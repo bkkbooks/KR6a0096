@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6a0096/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 失譯人名今附西晉錄佛言安般守意具行如法已欲次第學如如佛說為在天下得明如陰解月出立身立意立坐臥亦爾已比丘立意如是前後會有所益已前後有所益使不復見恠意已止意亦守六衰常守莫中止便知無為身若一切有意常守身止不願亦不願有亦不疑有亦不疑無有次第行在所疑便蚤得度生死若驚意知定喜淨時時法觀能得度老病如是可病驚精進道人自意生老結能得斷今世能得苦盡已警為聽所睡為覺警勝臥已警無有畏已精進曉睡日夜為學已求甘露便得滅苦人有是有利從歸佛為中夜常意在佛已覺得覺佛弟子常爾若中夜常念法僧聚亦爾行戒亦爾布施亦爾身護亦爾行禪亦爾不侵人亦爾定意亦爾爾空亦爾已覺能覺佛弟子常爾若中不墮思想問曰何等為便知無為身師曰泥為無為身何等為次第行謂今所到便當除次除是為次第行何等為時時法觀謂六入來時當即時校計是為時時法觀何等為道人自意謂教人精進當先自意行身自守意自守自為福中天上福未滿故自守福已滿便得禪
+  hash: sha256:e38192c0a18021d0de7af5b8273c9910c4bc41f778f3f83b50c46257811bdf1d
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 佛說治意經, id: KR6a0096_T_001-juan-start, juan_n: '001', jhead: 佛說治意經}
+  - {type: 'cbeta:juan-end', offset: 377, content: 佛說治意經, id: KR6a0096_T_001-juan-end, juan_n: '001', jhead: 佛說治意經}
+metadata:
+  title: 治意經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0096.xml
+    old_id: T01n0096
+hash: sha256:571740a5eaa9e84ba7db34fef9319295e21c3c539c4f981b20fdd3bd9e9327de

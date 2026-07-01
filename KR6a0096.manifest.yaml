@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6a0096/v1
+canonical_location: https://kanripo.org/bkk/KR6a0096/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 治意經
+  identifiers:
+    alt_id:
+    - T01n0096
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0096.xml
+    old_id: T01n0096
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 宋
+  label: 宋
+  source_xml_id: wit2
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6a0096_000.yaml, hash: 'sha256:576d293f5598e126cc1a7017e432f7837b63e26ed4b3d37ba62a23a000b59000'}
+  - {seq: 1, filename: KR6a0096_001.yaml, hash: 'sha256:4d93e297074aa026a8c9a36d8367b2c40f174c6f93f69faf02cca6211b732fe3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6a0096_001.markers.yaml, hash: 'sha256:c013f73c1251b394062dfb432e718ab402a8bd12c7d95eaeb002f3b34796e94b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6a0096_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 377
+  label: 佛說治意經
+  type: juan
+  level: 1
+hash: sha256:d8e5f869039d70fb8aa17e4d18470baa2d64639bd8635ab6d0560ecf84d6679e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
