@@ -7,7 +7,6 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR6a0096_T_001-0919a24, ed: T, 'n': 0919a24}
   - {type: xml-element, offset: 0, content: '', id: KR6a0096_T_001-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': Translator}}
   - {type: variant, offset: 2, length: 2, content: 人名, 宋: '', 元: ''}
-  - {type: substitution, offset: 8, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: xml-element, offset: 9, content: '', id: KR6a0096_T_001-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': Translator}}
   - {type: line-break, offset: 9, content: '', id: KR6a0096_T_001-0919a25, ed: T, 'n': 0919a25}
   - {type: xml-element, offset: 9, content: '', id: pT01p0919a2501, name: p, role: open, attrs: {'xml:id': pT01p0919a2501}}
@@ -26,7 +25,6 @@ markers:
   - {type: line-break, offset: 59, content: '', id: KR6a0096_T_001-0919a28, ed: T, 'n': 0919a28}
   - {type: punctuation, offset: 61, content: ；, id: KR6a0096_T_001-bkkpn10}
   - {type: punctuation, offset: 67, content: ，, id: KR6a0096_T_001-bkkpn11}
-  - {type: substitution, offset: 71, original: 恠, replacement: 怪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0603}}
   - {type: punctuation, offset: 73, content: ；, id: KR6a0096_T_001-bkkpn12}
   - {type: line-break, offset: 76, content: '', id: KR6a0096_T_001-0919a29, ed: T, 'n': 0919a29}
   - {type: punctuation, offset: 80, content: ；, id: KR6a0096_T_001-bkkpn13}
@@ -139,4 +137,4 @@ markers:
   - {type: xml-element, offset: 377, content: '', id: pT01p0919b1115_end, name: p, role: close, attrs: {'xml:id': pT01p0919b1115, 'cb:place': inline}}
   - {type: line-break, offset: 377, content: '', id: KR6a0096_T_001-0919b18, ed: T, 'n': 0919b18}
   back: []
-hash: sha256:c013f73c1251b394062dfb432e718ab402a8bd12c7d95eaeb002f3b34796e94b
+hash: sha256:99ed1d463be30ececc5bae08f4f3f4da6078941896e9fc6e25817d900eadf2c6
